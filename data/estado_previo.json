@@ -2,8 +2,8 @@
   "https://www.bunq.com/es/savings": {
     "nombre": "bunq - Cuenta de ahorro",
     "selector_css": "main",
-    "hash": "60291aba67a3ea16711292884adbd282b45449393daa39e5318bdc7b967b9222",
-    "ultimo_cambio": "2026-11-25T20:47:32+00:00"
+    "hash": "ab9610040f3214da3ea335b0fdff9db23eab0b77385df6fc2c6dc4bf469794ee",
+    "ultimo_cambio": "2026-12-02T09:41:07+00:00"
   },
   "https://crypto.com/es/cards": {
     "nombre": "Crypto.com - Tarjetas",
@@ -20,8 +20,8 @@
   "https://www.raisin.es/": {
     "nombre": "Raisin - Depósitos y cuentas",
     "selector_css": null,
-    "hash": "c48281dd694eb357632c165c42158fb9c0560c022c9041dd292f2fa4bd98f808",
-    "ultimo_cambio": "2026-12-01T00:34:43+00:00"
+    "hash": "f4ecfae9ad122355a5a139d8b12621bdd500e0dd80a685438c313d13819426ea",
+    "ultimo_cambio": "2026-12-02T09:41:07+00:00"
   },
   "https://myinvestor.es/": {
     "nombre": "MyInvestor - Cuenta remunerada",
@@ -50,13 +50,13 @@
   "https://es.igraal.com/": {
     "nombre": "iGraal - España",
     "selector_css": null,
-    "hash": "33f80cf8f5ae1072ebd0364025275e52ac6d2e953bdcc5c83eb1ee2796c5785a",
-    "ultimo_cambio": "2026-12-01T00:34:43+00:00"
+    "hash": "e26bfa0746440e715d98aea8af4eb7d490b6327ce3b34d510eacb9ed1d95ca45",
+    "ultimo_cambio": "2026-12-02T09:41:07+00:00"
   },
   "https://letyshops.com/es": {
     "nombre": "LetyShops - España",
     "selector_css": null,
-    "hash": "28e7baa8bd14ff2e63a01f17314ee00fb3c2d64a16eb7892248bddafd149eda7",
-    "ultimo_cambio": "2026-12-01T00:34:43+00:00"
+    "hash": "1d5f70ed3c7019e4464479ab7b1c35cc8e07d95b145eb438f3c20cafdc97b5e0",
+    "ultimo_cambio": "2026-12-02T09:41:07+00:00"
   }
 }
