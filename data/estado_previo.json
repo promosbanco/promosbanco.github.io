@@ -2,8 +2,8 @@
   "https://www.bunq.com/es/savings": {
     "nombre": "bunq - Cuenta de ahorro",
     "selector_css": "main",
-    "hash": "ab9610040f3214da3ea335b0fdff9db23eab0b77385df6fc2c6dc4bf469794ee",
-    "ultimo_cambio": "2026-12-02T09:41:07+00:00"
+    "hash": "be322195a8f3ca06558ee50d162bc198f58307d3830906c6cead83d40eb157d9",
+    "ultimo_cambio": "2026-12-04T11:54:54+00:00"
   },
   "https://crypto.com/es/cards": {
     "nombre": "Crypto.com - Tarjetas",
@@ -20,14 +20,14 @@
   "https://www.raisin.es/": {
     "nombre": "Raisin - Depósitos y cuentas",
     "selector_css": null,
-    "hash": "2da93127e7e9cb1a5fcbd3cc3f72cb50675213d2be764a6efb4e2be96e9298ac",
-    "ultimo_cambio": "2026-12-03T14:03:22+00:00"
+    "hash": "5dc025d5c804de9157ed8731f62c115bd4cea01e41a0751410a6cfb49befa440",
+    "ultimo_cambio": "2026-12-04T11:54:54+00:00"
   },
   "https://myinvestor.es/": {
     "nombre": "MyInvestor - Cuenta remunerada",
     "selector_css": null,
-    "hash": "79001bde811a491809b92d8592dca4b6ebe066910a2e8a1ed28927db8044a0bd",
-    "ultimo_cambio": "2026-12-03T14:03:22+00:00"
+    "hash": "c5563b207cbdf7fb8f676f740bb2a7b54593f3631138f8c7d39f9ba6b73614e9",
+    "ultimo_cambio": "2026-12-04T11:54:54+00:00"
   },
   "https://www.cetelem.es/": {
     "nombre": "Cetelem - Cuenta Suma",
@@ -50,13 +50,13 @@
   "https://es.igraal.com/": {
     "nombre": "iGraal - España",
     "selector_css": null,
-    "hash": "a2ad38f6713b538db9455f9044e1098450895ddb2a1bf460027609cbdd5b21c5",
-    "ultimo_cambio": "2026-12-03T14:03:22+00:00"
+    "hash": "e6bbbecf54ce230f1dcd72cedd4451af68fa4eb08ff12485d18858bd0a401510",
+    "ultimo_cambio": "2026-12-04T11:54:54+00:00"
   },
   "https://letyshops.com/es": {
     "nombre": "LetyShops - España",
     "selector_css": null,
-    "hash": "f25d5ba090ac11d85fdac7bd2ce6f3c6a99ebc102c7ea5dba9fe3c9918ec5435",
-    "ultimo_cambio": "2026-12-03T14:03:22+00:00"
+    "hash": "7ca4308fc1454c6171adf540c9ee7fb5d7efa29be860a4a15c30c65f0c6c91bd",
+    "ultimo_cambio": "2026-12-04T11:54:54+00:00"
   }
 }
