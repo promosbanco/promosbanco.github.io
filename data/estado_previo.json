@@ -20,8 +20,8 @@
   "https://www.raisin.es/": {
     "nombre": "Raisin - Depósitos y cuentas",
     "selector_css": null,
-    "hash": "aa6c42c35f13db3d2403cfd30e31d179c63bec1f6a5fbdc333bbe1afb0c68e53",
-    "ultimo_cambio": "2026-12-08T22:44:44+00:00"
+    "hash": "06cd1e9e0f8877e172bc0955d7c392dcc7cbc1e51cd2e7df1d076233c9a17a7d",
+    "ultimo_cambio": "2026-12-09T08:21:44+00:00"
   },
   "https://myinvestor.es/": {
     "nombre": "MyInvestor - Cuenta remunerada",
@@ -32,8 +32,8 @@
   "https://www.cetelem.es/": {
     "nombre": "Cetelem - Cuenta Suma",
     "selector_css": null,
-    "hash": "022830833bf69f9480d61a216d459c3e8b516acf563e4cd5d4764076d3b0f8d8",
-    "ultimo_cambio": "2026-11-23T23:00:20+00:00"
+    "hash": "0342ad22c098c605bb8963342f7aa188fe9af0615234cd3cedbe5086c19ac483",
+    "ultimo_cambio": "2026-12-09T08:21:44+00:00"
   },
   "https://www.sumup.com/es-es/pay/": {
     "nombre": "SumUp Pay - Cashback",
@@ -50,13 +50,13 @@
   "https://es.igraal.com/": {
     "nombre": "iGraal - España",
     "selector_css": null,
-    "hash": "90ee25dbac062194f311fdc824735ef4fc9716fab7a987f217fa9e135e59aaf1",
-    "ultimo_cambio": "2026-12-08T22:44:44+00:00"
+    "hash": "e987bbc1b0ef5ac2fb7ed02707d4a962d0aa43ede9d3c57aa365eb37f1496bc0",
+    "ultimo_cambio": "2026-12-09T08:21:44+00:00"
   },
   "https://letyshops.com/es": {
     "nombre": "LetyShops - España",
     "selector_css": null,
-    "hash": "3017dc0d7cfeddbcc7a9a5ab79e1284b453f2fe7fff76369928960e4bf63cbd6",
-    "ultimo_cambio": "2026-12-08T22:44:44+00:00"
+    "hash": "143d0fb692a4c2a3cfa3f156dba3578b42b4c3502d95588dca90f4e3c5ee357a",
+    "ultimo_cambio": "2026-12-09T08:21:44+00:00"
   }
 }
