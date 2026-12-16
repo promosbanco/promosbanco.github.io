@@ -2,8 +2,8 @@
   "https://www.bunq.com/es/savings": {
     "nombre": "bunq - Cuenta de ahorro",
     "selector_css": "main",
-    "hash": "0c0c3588361b5ce5de8c8864dabe5d98697ff7366b24e475516c19e52a42edae",
-    "ultimo_cambio": "2026-12-16T05:21:33+00:00"
+    "hash": "c4ee87416bc8cf33820aff0b2e1a0c08f0fae41682aafbe4758c9b3b0361ac01",
+    "ultimo_cambio": "2026-12-16T20:31:12+00:00"
   },
   "https://crypto.com/es/cards": {
     "nombre": "Crypto.com - Tarjetas",
@@ -20,8 +20,8 @@
   "https://www.raisin.es/": {
     "nombre": "Raisin - Depósitos y cuentas",
     "selector_css": null,
-    "hash": "2a19f4a6a423f8a47fc3ba73eb489132650773200cfc6cb83107f6ec279bbb14",
-    "ultimo_cambio": "2026-12-16T05:21:33+00:00"
+    "hash": "171a90be3fba6ff92fa0c3610bcc4eb07eac33b8ba80622bc2b2e341dc449b4e",
+    "ultimo_cambio": "2026-12-16T20:31:12+00:00"
   },
   "https://myinvestor.es/": {
     "nombre": "MyInvestor - Cuenta remunerada",
@@ -38,8 +38,8 @@
   "https://www.sumup.com/es-es/pay/": {
     "nombre": "SumUp Pay - Cashback",
     "selector_css": null,
-    "hash": "770a6745fb19aa4ffad055388d076ed1c99057e88aeb93c28d3e3eebf41390ff",
-    "ultimo_cambio": "2026-11-23T23:00:20+00:00"
+    "hash": "b62429858c7e645085be38ceef305e47340e56fbe1424e660d19652307c22147",
+    "ultimo_cambio": "2026-12-16T20:31:12+00:00"
   },
   "https://plazo.es/": {
     "nombre": "Plazo - Cashback",
@@ -56,7 +56,7 @@
   "https://letyshops.com/es": {
     "nombre": "LetyShops - España",
     "selector_css": null,
-    "hash": "265fd6cbcebb61af852a3acf9d3d97e4fe909e1a1a5710ab23d53512a6a7a6a1",
-    "ultimo_cambio": "2026-12-16T05:21:33+00:00"
+    "hash": "6c5404c411c34bf14a6aa267aa8bced667f94d5b3c0573c1e723865140cad362",
+    "ultimo_cambio": "2026-12-16T20:31:12+00:00"
   }
 }
