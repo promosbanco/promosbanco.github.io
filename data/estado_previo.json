@@ -44,19 +44,19 @@
   "https://plazo.es/": {
     "nombre": "Plazo - Cashback",
     "selector_css": null,
-    "hash": "e1add53879790a4d9df70913ea04ec27dcc1a120f92d85c5f07d12257a3e53be",
-    "ultimo_cambio": "2026-11-23T23:00:20+00:00"
+    "hash": "849a9592225898edd3cdadce820651634831bbd72858aeca0263910a1e594349",
+    "ultimo_cambio": "2026-12-17T03:47:20+00:00"
   },
   "https://es.igraal.com/": {
     "nombre": "iGraal - España",
     "selector_css": null,
-    "hash": "255f45211a61c228370b4e00ed0ea744707813a6d692d6950253aad6d11006ed",
-    "ultimo_cambio": "2026-12-16T05:21:33+00:00"
+    "hash": "fb844a99e6823b14c318cad6a71576194063a96c5c625b3a9d8d1454a6c6c1ad",
+    "ultimo_cambio": "2026-12-17T03:47:20+00:00"
   },
   "https://letyshops.com/es": {
     "nombre": "LetyShops - España",
     "selector_css": null,
-    "hash": "6c5404c411c34bf14a6aa267aa8bced667f94d5b3c0573c1e723865140cad362",
-    "ultimo_cambio": "2026-12-16T20:31:12+00:00"
+    "hash": "be69c1318713631101b366c9ad88d36f760e645510f30ac6bce6a6809f3f38b6",
+    "ultimo_cambio": "2026-12-17T03:47:20+00:00"
   }
 }
