@@ -2,8 +2,8 @@
   "https://www.bunq.com/es/savings": {
     "nombre": "bunq - Cuenta de ahorro",
     "selector_css": "main",
-    "hash": "c4ee87416bc8cf33820aff0b2e1a0c08f0fae41682aafbe4758c9b3b0361ac01",
-    "ultimo_cambio": "2026-12-16T20:31:12+00:00"
+    "hash": "03856de8d67920a55e822577d50dd37dca2d6692ca03ab64133bc0bf385ab6da",
+    "ultimo_cambio": "2026-12-19T02:57:46+00:00"
   },
   "https://crypto.com/es/cards": {
     "nombre": "Crypto.com - Tarjetas",
@@ -20,8 +20,8 @@
   "https://www.raisin.es/": {
     "nombre": "Raisin - Depósitos y cuentas",
     "selector_css": null,
-    "hash": "3fbf36d41617919b30b316a3477827d591439dd5390393459ad9f537fc59f683",
-    "ultimo_cambio": "2026-12-18T03:00:57+00:00"
+    "hash": "dffd3c1c0b3d69a8943842d7037789f62f8a46d4ec1ffbfee4fd226d8d6c5043",
+    "ultimo_cambio": "2026-12-19T02:57:46+00:00"
   },
   "https://myinvestor.es/": {
     "nombre": "MyInvestor - Cuenta remunerada",
@@ -38,8 +38,8 @@
   "https://www.sumup.com/es-es/pay/": {
     "nombre": "SumUp Pay - Cashback",
     "selector_css": null,
-    "hash": "b62429858c7e645085be38ceef305e47340e56fbe1424e660d19652307c22147",
-    "ultimo_cambio": "2026-12-16T20:31:12+00:00"
+    "hash": "c78f3395643293cc80d5701f50adee2bf3a38f31119476986a1454e2ee460799",
+    "ultimo_cambio": "2026-12-19T02:57:46+00:00"
   },
   "https://plazo.es/": {
     "nombre": "Plazo - Cashback",
@@ -50,13 +50,13 @@
   "https://es.igraal.com/": {
     "nombre": "iGraal - España",
     "selector_css": null,
-    "hash": "2f8c8221d292c8417fc7aa3bb80366aa77711a21b783dda5e6127e74e840c7d6",
-    "ultimo_cambio": "2026-12-18T17:02:31+00:00"
+    "hash": "7c6c3b99571717cac88dfc4b6f11cbb5ee250d6697eb00ca441d8599f63f853b",
+    "ultimo_cambio": "2026-12-19T02:57:46+00:00"
   },
   "https://letyshops.com/es": {
     "nombre": "LetyShops - España",
     "selector_css": null,
-    "hash": "3691eda40dbd2670b1819ee5d14124a3f25c8bde1d4263dabeab717915ecb530",
-    "ultimo_cambio": "2026-12-18T17:02:31+00:00"
+    "hash": "dc0319b1cde54fbd4600eae5948a29d5de4fbba32e3d1841a751c65f2fca1c9e",
+    "ultimo_cambio": "2026-12-19T02:57:46+00:00"
   }
 }
