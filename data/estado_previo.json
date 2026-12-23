@@ -20,8 +20,8 @@
   "https://www.raisin.es/": {
     "nombre": "Raisin - Depósitos y cuentas",
     "selector_css": null,
-    "hash": "73223c0334e28916a46a6d242420c57d2ac692718068fdecccf465f8085a7b30",
-    "ultimo_cambio": "2026-12-22T18:28:46+00:00"
+    "hash": "a06b8615ad7e9ffa99ea38e1f86456d4a72488abe96445fe7594b15ef311219c",
+    "ultimo_cambio": "2026-12-23T03:55:16+00:00"
   },
   "https://myinvestor.es/": {
     "nombre": "MyInvestor - Cuenta remunerada",
@@ -50,13 +50,13 @@
   "https://es.igraal.com/": {
     "nombre": "iGraal - España",
     "selector_css": null,
-    "hash": "94ea37e81a79b77a63a362e6ec45b5572c143ceb172556b932aa453be1deb0a6",
-    "ultimo_cambio": "2026-12-22T18:28:46+00:00"
+    "hash": "7514e49fd6b3d741f4f3bde13065da852b8b6a2b1030ff519cc4c5ccc20bc88e",
+    "ultimo_cambio": "2026-12-23T03:55:16+00:00"
   },
   "https://letyshops.com/es": {
     "nombre": "LetyShops - España",
     "selector_css": null,
-    "hash": "41b339382d81505b643766fa7e16f81d5b2523b472d056a8f494a65d30a62534",
-    "ultimo_cambio": "2026-12-22T18:28:46+00:00"
+    "hash": "cbb8d2f7a631116d3bec622f3690e88a6f8ab30bbc139cfcdce9b9424711755f",
+    "ultimo_cambio": "2026-12-23T03:55:16+00:00"
   }
 }
